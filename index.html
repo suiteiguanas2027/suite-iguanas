@@ -336,7 +336,7 @@ footer.site{text-align:center;color:var(--muted);font-size:.88rem;padding:26px 2
   <div class="cal-shell">
     <div class="cal-top">
       <h3>Calendario unificado de disponibilidad</h3>
-      <p>Elige una habitación y navega los meses. En computadora se ven dos meses a la vez; en celular, uno — grande y fácil de tocar. Datos reales sincronizados · Actualizado: 17 dic 2026</p>
+      <p>Elige una habitación y navega los meses. En computadora se ven dos meses a la vez; en celular, uno — grande y fácil de tocar. Datos reales sincronizados · Actualizado: 19 dic 2026</p>
     </div>
     <div class="cal-tabs" role="tablist" aria-label="Elige habitación para el calendario">
       <button class="cal-tab" role="tab" aria-selected="true" data-room="suite">Suite Iguanas</button>
@@ -523,23 +523,23 @@ footer.site{text-align:center;color:var(--muted);font-size:.88rem;padding:26px 2
 <script>
 var CAL_DATA={
   suite:{label:"Suite Iguanas · Bacocho",ranges:[
-    ["2026-12-24","2027-01-14","busy"],["2027-01-17","2027-01-18","busy"],["2027-01-28","2027-02-01","busy"],
+    ["2026-12-19","2026-12-21","busy"],["2026-12-24","2027-01-08","busy"],["2027-01-17","2027-01-18","busy"],["2027-01-28","2027-02-01","busy"],
     ["2027-03-01","2027-06-20","blocked"],["2027-08-30","2027-12-05","blocked"]],
-    summary:["<strong>24 dic 2026 – 14 ene 2027:</strong> reservado (temporada alta, reservas continuas)","<strong>17–18 ene 2027:</strong> reservado (1 noche) · <strong>28 ene – 1 feb 2027:</strong> reservado","<strong>1 mar – 20 jun 2027</strong> y <strong>30 ago – 5 dic 2027:</strong> no disponible en calendario"]},
+    summary:["<strong>19–21 dic 2026</strong> y <strong>24 dic 2026 – 8 ene 2027:</strong> reservado (temporada alta, reservas continuas)","<strong>17–18 ene 2027:</strong> reservado (1 noche) · <strong>28 ene – 1 feb 2027:</strong> reservado","<strong>1 mar – 20 jun 2027</strong> y <strong>30 ago – 5 dic 2027:</strong> no disponible en calendario"]},
   segura:{label:"Suite Iguanas 2 · Habitación Segura",ranges:[
     ["2026-12-21","2027-01-03","busy"],["2027-01-04","2027-01-06","busy"],
     ["2027-03-01","2027-12-05","blocked"]],
     summary:["<strong>21 dic 2026 – 3 ene 2027:</strong> reservado · <strong>4–6 ene 2027:</strong> reservado","<strong>1 mar – 5 dic 2027:</strong> no disponible en calendario"]},
   parejas:{label:"Suite Iguanas 3 · Parejas, Terraza Privada",ranges:[
-    ["2026-12-17","2026-12-18","busy"],["2026-12-21","2026-12-29","busy"],["2026-12-30","2027-01-07","busy"],
+    ["2026-12-21","2026-12-29","busy"],["2026-12-30","2027-01-07","busy"],
     ["2027-03-01","2027-12-05","blocked"]],
-    summary:["<strong>17–18 dic 2026</strong>, <strong>21–29 dic 2026</strong> y <strong>30 dic 2026 – 7 ene 2027:</strong> reservado (reservas continuas)","<strong>1 mar – 5 dic 2027:</strong> no disponible en calendario"]}
+    summary:["<strong>21–29 dic 2026</strong> y <strong>30 dic 2026 – 7 ene 2027:</strong> reservado (reservas continuas)","<strong>1 mar – 5 dic 2027:</strong> no disponible en calendario"]}
 };
 var MONTHS=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
 var currentRoom="suite";
 var baseDate=new Date(2026,11,1); // Dec 2026
 var viewDate=new Date(2026,11,1);
-var today=new Date(2026,11,12); // snapshot date context: 12 Dec 2026 per build
+var today=new Date(2026,11,17); // snapshot date context: 17 Dec 2026 per build
 function dstr(y,m,d){return y+"-"+String(m+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");}
 function statusFor(ds){
   var r=CAL_DATA[currentRoom].ranges;
